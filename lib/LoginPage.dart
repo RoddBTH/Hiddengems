@@ -11,9 +11,9 @@ class LoginPage extends StatelessWidget{
         width: double.infinity,
         decoration: BoxDecoration(
           gradient: LinearGradient(begin: Alignment.topCenter, colors: [
-            Colors.cyan.shade500,
-            Colors.cyan.shade400,
-            Colors.cyan.shade300
+            Colors.pinkAccent.shade700,
+            Colors.pinkAccent.shade400,
+            Colors.pinkAccent.shade100
           ])
         ),
         child: Column(
