@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400513198433",
+    "project_id": "hiddengems-6807a",
+    "storage_bucket": "hiddengems-6807a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400513198433:android:47a33ac4565bd6924ebd20",
+        "android_client_info": {
+          "package_name": "com.example.hiddengem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS1bc-tDPldYAe8Tnw7pfMPEHBRWjGcHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
